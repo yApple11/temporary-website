@@ -1,24 +1,31 @@
-<!--todo: Make video scrub through scrolling, add map to Walnut, put hack club button <hc-button arrow>Join Hack Club</hc-button>-->
+<!--todo:add map to Walnut, do a bit more with 3d models, look into adding table that demontrates acticitys happening at the club at that time. https://www.w3schools.com/css/css_grid.asp -->
 
 
 <!DOCTYPE html>
 <html lang="en">
     <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme/dist/hackclub.css" />
-<script type="module" src="https://unpkg.com/@hackclub/theme/dist/hackclub.js"></script>
-
     <head>
         <link rel="stylesheet" href="styles.css" />
+        <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
     </head>
-    <body>
+
+    <div class="top">
         <h1>Welcome to the Nuts and Bolts Club</h1>
         <video width="100%" autoplay loop>
-            <source src="nut_and_bolt.mp4" type="video/mp4">
-            <source src="nut_and_bolt.webm" type="video/webm">
+            <source src="nut_and_bolt_boomerang.mp4" type="video/mp4">
+            <source src="nut_and_bolt_boomerang.webm" type="video/webm">
             Your browser does not support the video tag.
         </video>
+    </div>
+
+    <div class="section">
         <h2>This is a hack club running at Walnut Hills High School</h2>
-        <div class="card1">
-            <h1>activities</h1>
-        </div>
-    </body>
+        <button>  
+            <a href="https://hackclub.com" class="button-link">Join Hack Club</a>
+        </button>
+        <model-viewer src="nut.glb" alt="Nut 3D model" camera-orbit camera-controls></model-viewer>
+    </div>
+
+    <footer> Made with ❤️ by <a href="https://github.com/yApple11" class="button-link"> yApple</a> </footer>
+
 </html>

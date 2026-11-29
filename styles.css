@@ -1,14 +1,48 @@
+/* The red is ec3750 and the black is 14171C */
+
+
 video {
   width: 100%;
-  height: auto;}
-
-body {
-  text-align: center;
-  color: white;
-  background-color: #14171C;
-
+  height: auto;
 }
+  
+
+.top {
+  text-align: center;
+  color: #ec3750;
+  background:  #14171C;
+  background-attachment: fixed;
+}
+h1 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.section {  text-align: center;
+  height: 100dvh;
+  width: 100%;
+  background: linear-gradient(to bottom, #14171C, #ec3750);
+}
+
 h2 {
-  font-size: 25px;
-  margin: 100px;
+  text-align: center;
+  font-size: 30px;
+}
+button {
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+model-viewer {
+  position: relative;
+  margin: 0 auto;
+  width: 75%;
+  height: 75%;
+}
+footer {
+  text-align: center;
+  background: #ec3750;
 }
