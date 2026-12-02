@@ -1,21 +1,30 @@
-<!--todo:add map to Walnut, do a bit more with 3d models, look into adding table that demontrates acticitys happening at the club at that time. https://www.w3schools.com/css/css_grid.asp -->
+<!--todo:add map to Walnut, do a bit more with 3d models, look into adding table that demontrates activitys happening at the club at that time. https://www.w3schools.com/css/css_grid.asp -->
 
 
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme/dist/hackclub.css" />
     <head>
         <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme/dist/hackclub.css" /> <!--hack club style-->
         <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
     </head>
 
+    <nav>
+        <a href ="/index.html">Home</a>
+        <a href ="/signup_page.html">Signup</a>
+    </nav>
+
+    <body>
     <div class="top">
+
         <h1>Welcome to the Nuts and Bolts Club</h1>
+
         <video width="100%" muted autoplay playsinline loop>
             <source src="nut_and_bolt_boomerang.mp4" type="video/mp4">
             <source src="nut_and_bolt_boomerang.webm" type="video/webm">
             Your browser does not support the video tag.
         </video>
+        
     </div>
 
     <div class="section">
@@ -23,8 +32,13 @@
         <button>  
             <a href="https://hackclub.com" class="button-link">Join Hack Club</a>
         </button>
-        <model-viewer src="nut.glb" alt="Nut 3D model" camera-orbit camera-controls></model-viewer>
+        <!--
+        <model-viewer src="nut_and_bolt.glb" alt="Nut 3D model" camera-orbit camera-controls></model-viewer> 
+        -->
     </div>
+    
+    </body>
+    
 
     <footer> Made with ❤️ by <a href="https://github.com/yApple11" class="button-link"> yApple</a> </footer>
 
