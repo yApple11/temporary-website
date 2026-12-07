@@ -6,9 +6,16 @@ video {
 }
 
 nav{
-  background-color: transparent;
+  background: transparent;
   text-align: center;
+  height: 50px;
   /*Can't just do something like h1 because nav isn't like that */
+  a{
+    color: #ec3750;
+    font-size: 30px;
+    padding: 20px;
+    cursor: pointer;
+  }
 }
 
 body{
@@ -34,20 +41,24 @@ model-viewer {
 }
 
 .section {  text-align: center;
-  height: 100dvh;
+  height: 40dvh;
   width: 100%;
   background: linear-gradient(to bottom, #14171C, #ec3750);
   h2 {
   text-align: center;
   font-size: 30px;
   }
+
   button {
-  background-color:#0662BE;
-  text-decoration: dotted;
-  border-radius: 50px;
-  padding: 10px 20px;
-  font-size: 20px;
-  cursor: pointer;
+    a{
+      font-size: 30px;
+    }
+    background-color:#ffffff;
+    text-decoration: dotted;
+    border-radius: 50px;
+    padding: 20px 20px;
+    font-size: 20px;
+    cursor: pointer;
   }
 }
 
@@ -55,10 +66,46 @@ model-viewer {
 footer {
   text-align: center;
   background: transparent;
+  padding: 10px;
 }
 
 
 
 .qr_and_info {
+  display:flex;
+  gap: 20px;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
+  height: 60dvh;
+  button {
+    background-color:#FF5C72;
+    text-decoration: dotted;
+    border-radius: 50px;
+    padding: 20px 50px;
+    cursor: pointer;
+    a{
+      font-size: 50px;
+      color: #FFF6EB;
+    }
+  }
+}
+
+.description {
+  background: #78A0C1;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  height:auto;
+  button {
+    background-color:#FF5C72;
+    text-decoration: dotted;
+    border-radius: 50px;
+    padding: 20px 50px;
+    cursor: pointer;
+    a{
+      font-size: 50px;
+      color: #FFF6EB;
+    }
+  }
 }
